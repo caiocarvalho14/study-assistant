@@ -237,7 +237,8 @@ function PreparacaoContent() {
         </dl>
       </section>
 
-      <section className="mt-6 overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
+      <div className="">
+        <section className="mt-6  overflow-hidden rounded-2xl border border-gray-200 bg-white shadow-sm">
         <header className="flex items-center justify-between gap-4 border-b border-gray-100 px-5 py-4">
           <div>
             <h2 className="font-semibold text-gray-900">Provas</h2>
@@ -399,6 +400,7 @@ function PreparacaoContent() {
           </ul>
         </section>
       )}
+      </div>
 
       <FieldsModal
         open={modal?.kind === "preparacao-form"}

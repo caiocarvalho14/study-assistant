@@ -45,7 +45,7 @@ export const LIMITES = {
   pausaMin: { min: 1, max: 60 },
 } as const;
 
-const CONFIG_PADRAO: TimerConfig = { modo: "timer", duracaoMin: 60, pausasQtd: 1, pausaMin: 10 };
+const CONFIG_PADRAO: TimerConfig = { modo: "timer", duracaoMin: 60, pausasQtd: 0, pausaMin: 10 };
 
 const ESTADO_INICIAL: TimerEstado = {
   config: CONFIG_PADRAO,

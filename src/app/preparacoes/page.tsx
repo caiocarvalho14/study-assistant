@@ -205,7 +205,7 @@ function PreparacoesContent() {
                   {prova ? (
                     <div className="flex items-start gap-2">
                       <CalendarIcon className="mt-0.5 size-4 shrink-0 text-blue-600" />
-                      <div>l
+                      <div>
                         <p className="text-sm font-medium text-gray-900">
                           {rotuloProva(prova.dias)}
                         </p>

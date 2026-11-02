@@ -79,29 +79,6 @@ export function NumberStepper({
         </div>
       </div>
 
-      {presets && (
-        <div className="mt-2 flex flex-wrap gap-1.5">
-          {presets.map((preset) => {
-            const ativo = value === preset;
-            return (
-              <button
-                key={preset}
-                type="button"
-                onClick={() => onChange(limitar(preset))}
-                aria-pressed={ativo}
-                className={`cursor-pointer rounded-full border px-2.5 py-1 text-xs font-medium tabular-nums transition ${
-                  ativo
-                    ? "border-blue-200 bg-blue-50 text-blue-700"
-                    : "border-gray-200 bg-white text-gray-600 hover:bg-gray-50"
-                }`}
-              >
-                {preset}
-                {unit ? ` ${unit}` : ""}
-              </button>
-            );
-          })}
-        </div>
-      )}
     </div>
   );
 }

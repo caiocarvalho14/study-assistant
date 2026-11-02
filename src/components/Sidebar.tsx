@@ -5,7 +5,7 @@ import Link from "next/link";
 import { usePathname, useRouter } from "next/navigation";
 import { useAuth } from "@/contexts/AuthContext";
 
-import { House, Book , ClockPlus , Flag , Layers} from "lucide-react";
+import { House, Book, ClockPlus, Flag, Layers, CalendarDays } from "lucide-react";
 
 type NavItem = {
   label: string;
@@ -65,11 +65,17 @@ const navItems: NavItem[] = [
     ),
   },
   {
-  label: "Flashcards",
-  href: "/flashcards",
-  disabled: false,
-  icon: <Layers className="size-5 shrink-0" />,
-},
+    label: "Flashcards",
+    href: "/flashcards",
+    disabled: false,
+    icon: <Layers className="size-5 shrink-0" />,
+  },
+  {
+    label: "Calendário",
+    href: "/calendario",
+    disabled: false,
+    icon: <CalendarDays className="size-5 shrink-0" />,
+  },
 ];
 
 export function Sidebar() {
