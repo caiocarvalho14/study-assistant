@@ -41,7 +41,7 @@ export async function createPreparacao(input: PreparacaoInput): Promise<string> 
       banca_organizadora: input.banca,
       cargo: input.cargo,
       url_do_edital: orNull(input.url),
-      istituicao:input.instituicao
+      instituicao:input.instituicao
     })
     .select("id")
     .single();
